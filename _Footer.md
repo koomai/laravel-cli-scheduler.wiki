@@ -1,0 +1,1 @@
+This footer has been generated automatically
